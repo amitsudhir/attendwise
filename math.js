@@ -1,0 +1,2 @@
+export function valid(t,a,g){return Number.isSafeInteger(t)&&Number.isSafeInteger(a)&&t>=0&&a>=0&&a<=t&&Number.isFinite(g)&&g>0&&g<=100}
+export function calculate(t,a,g){if(!valid(t,a,g))return null;if(!t)return {pct:null,recover:1,miss:0};const pct=a/t*100;const delta=g*t-100*a;return {pct,recover:delta<=1e-8?0:g===100?Infinity:Math.ceil(delta/(100-g)-1e-9),miss:Math.max(0,Math.floor(-delta/g+1e-9))}}
