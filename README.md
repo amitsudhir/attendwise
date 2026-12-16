@@ -2,7 +2,7 @@
 
 A minimal attendance calculator and planner for students.
 
-**Live:** https://attendwise-amitsudhir.vercel.app
+**Live:** https://attcalc.vercel.app
 
 - Calculate attendance, required classes and safe absences.
 - Track subjects and simulate future attendance.
